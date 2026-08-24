@@ -2,6 +2,8 @@
 
 An interactive **Sales Analysis Dashboard built in Microsoft Excel** to transform raw sales data into meaningful insights about revenue, profit, customers, products, regions, and monthly performance.
 
+<p align="center"> <img src="Dashboard.png" alt="Sales Analysis Dashboard" width="100%"> </p>
+
 ---
 
 ## 🎯 Business Problem
