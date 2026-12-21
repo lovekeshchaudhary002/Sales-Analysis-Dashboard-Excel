@@ -53,15 +53,11 @@ An interactive **Sales Analysis Dashboard built in Microsoft Excel** to transfor
 
 The **East region generated the highest sales ($406K)** and also the **highest profit ($135K)**.
 
-**Business Impact:** The strategies used in the East region can be analyzed and applied to lower-performing regions.
-
 ---
 
 ## 🪑 2. Chair Is the Top Product Category
 
 The **Chair category generated the highest sales of $345.7K** and sold **1,326 units**, making it the strongest product category.
-
-**Business Impact:** High-performing products should receive priority in inventory planning and promotions.
 
 ---
 
@@ -69,15 +65,11 @@ The **Chair category generated the highest sales of $345.7K** and sold **1,326 u
 
 Sales peaked in **May at $165.7K**, while **June recorded the lowest sales at $88.8K**.
 
-**Business Impact:** The business should investigate what drove May's success and identify the reasons behind June's decline.
-
 ---
 
 ## 👑 4. Vivian Was the Top Customer
 
 **Vivian generated the highest individual sales of $28.35K**, followed by Alaia and Harold.
-
-**Business Impact:** High-value customers can be targeted through loyalty programs and personalized offers.
 
 ---
 
@@ -88,8 +80,6 @@ The project identified:
 * **Total Revenue:** $1.44M
 * **Total Profit:** $475.9K
 * **Profit Margin:** ~33%
-
-**Business Impact:** The dashboard makes it easier to monitor revenue, costs, and profitability across product categories.
 
 ---
 
