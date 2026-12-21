@@ -8,10 +8,6 @@ An interactive **Sales Analysis Dashboard built in Microsoft Excel** to transfor
 
 ## 🎯 Business Problem
 
-The business had **500 individual sales transactions**, making it difficult to quickly understand overall performance and identify important trends.
-
-### Goal
-
 * Which region generates the most sales and profit?
 * Which products perform best?
 * Who are the top customers?
@@ -31,10 +27,6 @@ The business had **500 individual sales transactions**, making it difficult to q
 * Converted raw data into actionable business insights
 
 ---
-
-## 🛠️ Tools & Methodology
-
-**Tool:** Microsoft Excel
 
 **Techniques Used:**
 
@@ -98,21 +90,6 @@ The project identified:
 * **Profit Margin:** ~33%
 
 **Business Impact:** The dashboard makes it easier to monitor revenue, costs, and profitability across product categories.
-
----
-
-# 🚀 Business Value Created
-
-This dashboard helps transform **500 raw transactions into one centralized decision-making tool**.
-
-It enables stakeholders to quickly:
-
-* Identify top-performing regions
-* Monitor revenue and profit
-* Track monthly sales trends
-* Identify valuable customers
-* Optimize product and inventory decisions
-* Detect low-performing periods
 
 ---
 
